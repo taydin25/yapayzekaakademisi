@@ -3,3 +3,8 @@
 .idea/
 __pycache__/
 .env
+.venv/
+.venv_backup/
+.idea/
+__pycache__/
+.env

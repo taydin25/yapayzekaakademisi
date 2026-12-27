@@ -3,7 +3,7 @@ Program 300 örnek müşteri oluşturur. Müşterinin kalacağını (0) veya ayr
 Çalıştırma:
 Proje klasöründe şu komutları çalıştırın. Python 3.12 ile test edildi.
 python -m pip install --only-binary=:all: -r requirements.txt
-python main.py
+python assignment-midterm.py
 
 Sonuç:
 180 müşteriyle eğitim yaptım. 60 müşteriyle iki modeli karşılaştırdım. Doğrulama F1 puanı Logistic Regression için 0,612, KNN için 0,429 oldu.

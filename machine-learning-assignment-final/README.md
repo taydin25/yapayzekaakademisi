@@ -5,7 +5,7 @@ Türkiye Yapay Zeka Akademisi · Makine Öğrenmesi Final Ödevi · Tunahan Ayd�
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python main.py
+python assignment-final.py
 
 Deney:
 Sınıf oranları korunarak 1.077 eğitim, 360 doğrulama ve 360 test örneği ayrıldı. Eğitimde IQR kuralının işaretlediği 2.019 piksel değeri fiziksel sınırlar içindeydi. 
